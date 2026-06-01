@@ -1,0 +1,11 @@
+# Python ignores
+venv/
+__pycache__/
+*.pyc
+
+# Node/React ignores
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables (Never upload passwords!)
+.env
