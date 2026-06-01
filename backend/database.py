@@ -1,9 +1,10 @@
 import os
 from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base, sessionmaker
+from dotenv import load_dotenv
+load_dotenv() # This loads the variables from the .env file
 
-# Replace with your local PostgreSQL credentials or environment variable
-DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://neondb_owner:npg_yEQK6nJ0FbHm@ep-mute-tree-aodtro8o.c-2.ap-southeast-1.aws.neon.tech/neondb?sslmode=require")
+DATABASE_URL = os.getenv("DATABASE_URL")
 
 engine = create_engine(DATABASE_URL)
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
